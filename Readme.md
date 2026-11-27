@@ -148,9 +148,22 @@ Based on the analysis, a business could:
 
 5\. Explore reactivation campaigns for Hibernating customers.
 
+## Dashboard Preview
+
+I created this Power BI dashboard to explore the different customer segments and understand their purchasing behaviour.
+
+### Customer Segmentation Overview
+
+![Customer Segmentation Overview](<Power BI dashboard screenshots/Screenshot 2026-11-28 021220.png>)
+
+### Customer Segment Analysis
+
+![Customer Segment Analysis](<Power BI dashboard screenshots/Screenshot 2026-11-28 021254.png>)
 
 
-\## What I Learned
+
+
+## What I Learned
 
 
 
